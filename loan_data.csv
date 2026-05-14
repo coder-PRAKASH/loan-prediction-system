@@ -1,0 +1,9 @@
+Income,CreditScore,LoanStatus
+High,Good,Approved
+High,Good,Approved
+Medium,Good,Approved
+Low,Bad,Rejected
+Low,Bad,Rejected
+Medium,Bad,Rejected
+High,Bad,Approved
+Medium,Good,Approved
